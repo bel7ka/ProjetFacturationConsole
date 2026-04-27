@@ -1,0 +1,15 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.dotCover
+*.Backup
+*.log
+*.vs
+*TestResults*/
+*.ncrunch*
+*.userosscache
+*.ide
+**/bin/
+**/obj/
